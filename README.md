@@ -10,8 +10,6 @@ https://raw.githubusercontent.com/oceanthunder/OnlyFriends/refs/heads/main/power
 
 ## Screenshots
 
-## Screenshots
-
 | Home feed | Explore page | No Reels | Search page |
 | :---: | :---: | :---: | :---: |
 | <img src="home.jpg" alt="Home" width="200"> | <img src="explore.jpg" alt="Explore" width="200"> | <img src="reels.jpg" alt="Reels" width="200"> | <img src="search.jpg" alt="Search" width="200"> |
