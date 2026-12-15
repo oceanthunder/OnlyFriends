@@ -7,3 +7,15 @@ Copy the link below, go to **uBlock Origin > Dashboard > Filter lists**, scroll 
 ```text
 https://raw.githubusercontent.com/oceanthunder/OnlyFriends/refs/heads/main/powerOfFriendship.txt
 ```
+
+![Home](home.jpg)
+*Home feed view.*
+
+![Explore](explore.jpg)
+*Explore page view.*
+
+![Reels](reels.jpg)
+*Reels view.*
+
+![Search](search.jpg)
+*Search page view.*
