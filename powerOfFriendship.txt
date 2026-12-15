@@ -1,4 +1,12 @@
 ! Title: OnlyFriends 
+! Description: Hide Instagram suggested posts and reels
+! Version: 1.0.0
+! Last modified: 2026-12-15 13:21
+! Expires: 2 weeks (update frequency)
+! Homepage: https://github.com/oceanthunder/OnlyFriends
+! License: https://github.com/oceanthunder/OnlyFriends/blob/main/LICENSE
+
+
 
 ! 1. SEARCH
 instagram.com##main:not(:has(article)):not(:has(header)) a[href^="/p/"]
