@@ -1,0 +1,23 @@
+! 1. SEARCH
+instagram.com##main:not(:has(article)):not(:has(header)) a[href^="/p/"]
+instagram.com##main:not(:has(article)):not(:has(header)) a[href^="/reel/"]
+instagram.com##main:not(:has(article)):not(:has(header)) [role="progressbar"]
+instagram.com##main:not(:has(article)):not(:has(header)) svg[aria-label="Loading..."]
+
+! 2. REELS
+instagram.com##div:has(> a[href="/reels/"]):not(:has(a[href="/"]))
+instagram.com##a[href="/reels/"]
+
+! 3. HOME
+instagram.com##+js(json-prune, require.0.3.0.__bbox.require.0.3.1.__bbox.result.data.xdt_api__v1__feed__timeline__connection.edges.[-].node.explore_story.media require.0.3.0.__bbox.require.0.3.1.__bbox.result.data.xdt_api__v1__feed__timeline__connection.edges.[-].node.bloks_netego.id)
+instagram.com##+js(json-prune-xhr-response, data.xdt_api__v1__feed__timeline__connection.edges.[-].node.explore_story.media data.xdt_api__v1__feed__timeline__connection.edges.[-].node.bloks_netego.id data.xdt_api__v1__feed__timeline__connection.edges.[-].node.end_of_feed_demarcator.title, , propsToMatch, url:/graphql)
+instagram.com##+js(json-prune-fetch-response, data.xdt_api__v1__feed__timeline__connection.edges.[-].node.explore_story.media data.xdt_api__v1__feed__timeline__connection.edges.[-].node.bloks_netego.id data.xdt_api__v1__feed__timeline__connection.edges.[-].node.end_of_feed_demarcator.title, , propsToMatch, url:/graphql)
+instagram.com##article:has([role="button"]:has-text(/^Follow$/)) > div:remove()
+instagram.com##article:has(button:has-text(/^Follow$/)) > div:remove()
+instagram.com##article:has-text(/Suggested for you/i) > div:remove()
+instagram.com##main:has(article) div:has(> span:has-text(/^Suggested posts$/i)):not(:has(article)):remove()
+instagram.com##main:has(article) div:has(> div > span:has-text(/^Suggested posts$/i)):not(:has(article)):remove()
+instagram.com##main:has(article) [role="progressbar"]
+instagram.com##main:has(article) svg[aria-label="Loading..."]
+www.instagram.com##main span:has-text(/^Suggested posts$/i)
+www.instagram.com##main h3:has-text(/^Suggested posts$/i)
