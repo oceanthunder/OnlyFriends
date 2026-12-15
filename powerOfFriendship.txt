@@ -1,3 +1,5 @@
+! Title: OnlyFriends 
+
 ! 1. SEARCH
 instagram.com##main:not(:has(article)):not(:has(header)) a[href^="/p/"]
 instagram.com##main:not(:has(article)):not(:has(header)) a[href^="/reel/"]
