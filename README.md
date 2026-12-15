@@ -8,14 +8,10 @@ Copy the link below, go to **uBlock Origin > Dashboard > Filter lists**, scroll 
 https://raw.githubusercontent.com/oceanthunder/OnlyFriends/refs/heads/main/powerOfFriendship.txt
 ```
 
-![Home](home.jpg)
-*Home feed view.*
+## Screenshots
 
-![Explore](explore.jpg)
-*Explore page view.*
+## Screenshots
 
-![Reels](reels.jpg)
-*Reels view.*
-
-![Search](search.jpg)
-*Search page view.*
+| Home feed | Explore page | Reels | Search page |
+| :---: | :---: | :---: | :---: |
+| <img src="home.jpg" alt="Home" width="200"> | <img src="explore.jpg" alt="Explore" width="200"> | <img src="reels.jpg" alt="Reels" width="200"> | <img src="search.jpg" alt="Search" width="200"> |
